@@ -16,8 +16,9 @@ KEY_BLOCK_SUFFIX = "PRIVATE" + " KEY"
 PRIVATE_KEY_MARKER = KEY_BLOCK_PREFIX + r"(RSA|EC|DSA|OPENSSH )?" + KEY_BLOCK_SUFFIX
 GITHUB_TOKEN_MARKER = "github" + r"_pat_[A-Za-z0-9_]+|" + "ghp" + r"_[A-Za-z0-9_]{20,}"
 OPENAI_KEY_MARKER = "sk" + r"-[A-Za-z0-9]{20,}"
-QUICK_RULE_HEADING = "## 快速规则（日常任务先读这里）"
-DEFAULT_OUTPUT_HEADING = "## 默认输出"
+QUICK_RULE_HEADING = "## Quick Rules (read this first for everyday tasks)"
+DEFAULT_OUTPUT_HEADING = "## Default Output"
+CAPABILITY_HEADING = "## Capability"
 SKILL_ID_PATTERN = re.compile(r"<!--\s*skill-id:\s*cs-[a-z0-9]{3}-[a-f0-9]{8}\s*-->")
 MAX_SKILL_DESCRIPTION_CHARS = 450
 MAX_TOTAL_DESCRIPTION_CHARS = 5000
@@ -152,17 +153,37 @@ def validate_skill_inventory() -> list[str]:
     if errors:
         return errors
 
-    expected = collect_inventory()
     try:
         actual_json = json.loads(SKILL_INVENTORY_JSON.read_text(encoding="utf-8"))
     except json.JSONDecodeError as exc:
         return [f"docs/skill-inventory.json: invalid JSON: {exc}"]
 
+    # The committed inventory is a snapshot of the maintainer's local skill
+    # environment: it embeds a snapshot date and entries from local sources
+    # (~/.codex/skills, ~/.agents/skills, plugin caches) that do not exist on
+    # a CI runner, so regenerating it wholesale can never match there.
+    # Validate deterministically instead: the coffee-release entries (the
+    # skills shipped from this repository) must match the current skills/
+    # tree, and the Markdown must render exactly from the committed JSON.
+    expected_release = {
+        item["name"]: item
+        for item in collect_inventory()["skills"]
+        if item["source"] == "coffee-release"
+    }
+    actual_release = {
+        item["name"]: item
+        for item in actual_json.get("skills", [])
+        if item.get("source") == "coffee-release"
+    }
+    if actual_release != expected_release:
+        errors.append(
+            "docs/skill-inventory.json coffee-release entries are stale or "
+            "inconsistent with skills/ (regenerate with scripts/build_skill_inventory.py)"
+        )
+
     actual_md = SKILL_INVENTORY_MD.read_text(encoding="utf-8")
-    if actual_json != expected:
-        errors.append("docs/skill-inventory.json is stale or inconsistent with scripts/build_skill_inventory.py")
-    if actual_md != render_markdown(expected):
-        errors.append("docs/SKILL_INVENTORY.md is stale or inconsistent with scripts/build_skill_inventory.py")
+    if actual_md != render_markdown(actual_json):
+        errors.append("docs/SKILL_INVENTORY.md does not render from docs/skill-inventory.json")
     return errors
 
 
@@ -283,7 +304,7 @@ def main() -> None:
                 errors.append(f"{path}: frontmatter description differs from manifest")
         if QUICK_RULE_HEADING not in text:
             errors.append(f"{path}: missing quick rules section")
-        elif "## 能力定位" in text and text.index(QUICK_RULE_HEADING) > text.index("## 能力定位"):
+        elif CAPABILITY_HEADING in text and text.index(QUICK_RULE_HEADING) > text.index(CAPABILITY_HEADING):
             errors.append(f"{path}: quick rules section must appear before capability positioning")
         if DEFAULT_OUTPUT_HEADING not in text:
             errors.append(f"{path}: missing default output section")

@@ -1,6 +1,6 @@
 ---
 name: coff0xc-software-engineering
-description: "Use when the user requests dev/software engineering: build product, repo repair, failing tests/CI, bugfix, feature/refactor, full-stack/end-to-end implementation, REST API/frontend UI implementation, scripts, Python/JS/TS/Go/Rust/Java/C/C++/Shell, dashboard/admin/API, browser smoke, diff/lockfile hygiene, minimal fix, direct implementation, prove it works. Manual trigger: Use coff0xc-software-engineering."
+description: "Use for dev/software engineering: build product, repo repair, failing tests/CI, bugfix, feature/refactor, full-stack implementation, REST API/frontend UI, scripts, Python/JS/TS/Go/Rust/Java/C/C++/Shell, dashboard/API, browser smoke, minimal fix, prove it works. Trigger: use coff0xc-software-engineering."
 ---
 
 # coff0xc-software-engineering

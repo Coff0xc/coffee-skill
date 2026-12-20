@@ -1,6 +1,6 @@
 ---
 name: coff0xc-authorized-assessment
-description: "Use only for authorized security assessment: when the user requests authorized assessment, ROE, attack surface, recon/fingerprint, red team/adversary emulation, defensive attack-chain planning, control validation, CDN/WAF boundaries, phishing/social-engineering simulation planning, or reports. Confirm scope first for high-risk actions. Manual trigger: Use coff0xc-authorized-assessment."
+description: "Use only for authorized security assessment: ROE, attack surface, recon/fingerprint, red team/adversary emulation, defensive attack-chain planning, control validation, CDN/WAF boundaries, phishing simulation planning, reports. Confirm scope first. Trigger: use coff0xc-authorized-assessment."
 ---
 
 # coff0xc-authorized-assessment

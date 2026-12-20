@@ -1,6 +1,6 @@
 ---
 name: coff0xc-cloud-devsecops
-description: "Use when the user requests cloud, container, Kubernetes/K8s, serverless, DevSecOps, supply chain, CI/CD, or secrets: AWS/Azure/GCP, IAM, S3/Blob/GCS, Docker, Terraform/IaC, GitHub Actions, SBOM/SCA, secret scanning, pipeline risk. Manual trigger: Use coff0xc-cloud-devsecops."
+description: "Use for cloud, container, Kubernetes/K8s, serverless, DevSecOps, supply chain, CI/CD, secrets: AWS/Azure/GCP, IAM, S3/Blob/GCS, Docker, Terraform/IaC, GitHub Actions, SBOM/SCA, secret scanning, pipeline risk. Trigger: use coff0xc-cloud-devsecops."
 ---
 
 # coff0xc-cloud-devsecops

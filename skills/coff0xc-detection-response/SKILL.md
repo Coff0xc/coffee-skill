@@ -1,6 +1,6 @@
 ---
 name: coff0xc-detection-response
-description: "Use when the user requests SOC, security operations, detection engineering, threat hunting/intel, incident response/IR, forensics, malware, or phishing: SIEM, Sigma, YARA, IOC, logs, alerts, EDR, timeline, alert tuning, false positives, and detection logic. Manual trigger: Use coff0xc-detection-response."
+description: "Use for SOC, security operations, detection engineering, threat hunting/intel, incident response/IR, forensics, malware, phishing: SIEM, Sigma, YARA, IOC, logs, alerts, EDR, timeline, alert tuning, false positives. Trigger: use coff0xc-detection-response."
 ---
 
 # coff0xc-detection-response

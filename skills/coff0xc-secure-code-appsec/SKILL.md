@@ -1,6 +1,6 @@
 ---
 name: coff0xc-secure-code-appsec
-description: "Use when the user requests code/AppSec audit: source/sink, taint, Web/API/GraphQL/OAuth, CSP/CORS/Cookie, LLM prompt injection, access control/authorization bypass, SSRF/XSS/SQLi, backdoor/Webshell, security regression. Authorized scope only. Manual trigger: Use coff0xc-secure-code-appsec."
+description: "Use for code/AppSec audit: source/sink, taint, Web/API/GraphQL/OAuth, CSP/CORS/Cookie, LLM prompt injection, authorization bypass, SSRF/XSS/SQLi, backdoor/Webshell, security regression. Authorized scope only. Trigger: use coff0xc-secure-code-appsec."
 ---
 
 # coff0xc-secure-code-appsec

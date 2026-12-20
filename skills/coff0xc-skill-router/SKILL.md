@@ -1,6 +1,6 @@
 ---
 name: coff0xc-skill-router
-description: "Coff0xc lightweight skill router/composer. Use only when the user asks AI to decide which coff0xc skills to use, chain skills, build a task/workflow graph, orchestrate vibe coding, handle cross-domain/multi-domain work, or recover an uncertain trigger. Also for broad plan work spanning dev API UI or security cloud identity detection compliance Office. Chinese triggers: autonomous orchestration, multiple skills, AI decides, cross-domain, workflow graph. Do not use the router for narrow tasks."
+description: "Coff0xc lightweight skill router/composer. Use only when the user asks AI to decide which coff0xc skills to use, chain skills, build a task/workflow graph, orchestrate vibe coding, handle cross-domain work, or recover an uncertain trigger. Not for narrow tasks."
 ---
 
 # coff0xc-skill-router
