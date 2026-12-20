@@ -1,6 +1,6 @@
 ---
 name: coff0xc-ui-doc-output
-description: "Use when the user requests UI/frontend/product surface/report/translation polish: dashboard/admin/SaaS, component/design system, responsive/mobile, accessibility/ARIA/contrast, loading/empty/error/hover/focus/keyboard states, browser smoke/screenshot/console cleanliness, anti-AI visual polish. Use office-doc-tools for formal Office files. Manual trigger: Use coff0xc-ui-doc-output."
+description: "Use for UI/frontend/product surface/report/translation polish: dashboard/admin/SaaS, component/design system, responsive/mobile, accessibility/ARIA/contrast, loading/empty/error/hover/focus/keyboard states, browser smoke/screenshot, anti-AI visual polish. Trigger: use coff0xc-ui-doc-output."
 ---
 
 # coff0xc-ui-doc-output

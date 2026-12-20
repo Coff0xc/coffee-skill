@@ -1,6 +1,6 @@
 ---
 name: coff0xc-api-data-platform
-description: "Use when the user requests API, database, data platform, CLI/SDK, or interface contracts: REST, GraphQL, OpenAPI, SQL/Postgres, schema/migration, pagination, authentication/authorization, error codes, JSON, ETL, data quality, usage ledger, filter builder, impact analysis. Manual trigger: Use coff0xc-api-data-platform."
+description: "Use for API, database, data platform, CLI/SDK, interface contracts: REST, GraphQL, OpenAPI, SQL/Postgres, schema/migration, pagination, auth, error codes, JSON, ETL, data quality, usage ledger, impact analysis. Trigger: use coff0xc-api-data-platform."
 ---
 
 # coff0xc-api-data-platform

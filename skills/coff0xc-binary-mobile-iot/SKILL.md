@@ -1,6 +1,6 @@
 ---
 name: coff0xc-binary-mobile-iot
-description: "Use when the user requests reverse engineering, PWN, kernel, APK/IPA, Frida, firmware, IoT/ICS/SCADA, PLC/Modbus, UART/JTAG/SPI, BLE/RF, CTF, crypto review, constant-time, device packages, or executable analysis. Manual trigger: Use coff0xc-binary-mobile-iot."
+description: "Use for reverse engineering, PWN, kernel, APK/IPA, Frida, firmware, IoT/ICS/SCADA, PLC/Modbus, UART/JTAG/SPI, BLE/RF, CTF, crypto review, constant-time, device packages, executable analysis. Trigger: use coff0xc-binary-mobile-iot."
 ---
 
 # coff0xc-binary-mobile-iot

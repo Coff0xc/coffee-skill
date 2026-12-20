@@ -1,6 +1,6 @@
 ---
 name: coff0xc-network-protocol-security
-description: "Use when the user requests network/protocol security: TLS, DNS, TCP/UDP, HTTP/2, HTTP/3, QUIC, WiFi, Bluetooth/BLE, RF, packet/pcap/Wireshark, packet capture, handshakes, state machines, secure communication, ProVerif, or Mermaid protocol diagrams. Manual trigger: Use coff0xc-network-protocol-security."
+description: "Use for network/protocol security: TLS, DNS, TCP/UDP, HTTP/2, HTTP/3, QUIC, WiFi, Bluetooth/BLE, RF, packet/pcap/Wireshark, handshakes, state machines, secure communication, ProVerif, Mermaid protocol diagrams. Trigger: use coff0xc-network-protocol-security."
 ---
 
 # coff0xc-network-protocol-security

@@ -1,6 +1,6 @@
 ---
 name: coff0xc-blockchain-security
-description: "Use when the user requests blockchain, smart contract, DeFi/Web3, or multi-chain security: Solidity/EVM, Solana, Cosmos, Substrate, Cairo/StarkNet, TON, Algorand, AMM, oracle, bridge, token/NFT, Foundry/Hardhat/Slither, asset flows, and permissions. Manual trigger: Use coff0xc-blockchain-security."
+description: "Use for blockchain, smart contract, DeFi/Web3, multi-chain security: Solidity/EVM, Solana, Cosmos, Substrate, Cairo/StarkNet, TON, Algorand, AMM, oracle, bridge, token/NFT, Foundry/Hardhat/Slither, asset flows, permissions. Trigger: use coff0xc-blockchain-security."
 ---
 
 # coff0xc-blockchain-security

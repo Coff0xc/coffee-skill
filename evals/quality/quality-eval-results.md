@@ -56,7 +56,7 @@ No fixture errors.
 - PASS `ui-mobile-screenshot-exists`: evals/quality/golden-responses/ui-admin-dashboard-visual-gate/screenshots/mobile.png exists
 - PASS `ui-desktop-screenshot-is-real-png`: png dimensions 1280x800, required >= 900x600
 - PASS `ui-mobile-screenshot-is-real-png`: png dimensions 390x844, required >= 320x600
-- PASS `ui-render-audit-links-html-screenshots-console-layout-aesthetic`: {"aesthetic_score": 8.2, "checks": {"console_clean": true, "desktop_mobile_present": true, "html_matches_screenshots": true, "no_overlap": true, "professional_aesthetic": true}, "clipped_text_count": 0, "console_errors": 0, "console_warnings": 0, "html_sha256": "29dd0fbba70a2d6432e7eb30545964e94c08e7fdd98865e547d06f12b9d7157e", "overlap_count": 0}
+- PASS `ui-render-audit-links-html-screenshots-console-layout-aesthetic`: {"aesthetic_score": 8.2, "checks": {"console_clean": true, "desktop_mobile_present": true, "html_matches_screenshots": true, "no_overlap": true, "professional_aesthetic": true}, "clipped_text_count": 0, "console_errors": 0, "console_warnings": 0, "html_sha256": "8f0fb158fb3c76dca4adfcf8a403b050e0f2ee3542089abe606951d7863492bf", "overlap_count": 0}
 ### dev-repo-repair-ci-gate
 
 - Skill: `coff0xc-software-engineering`

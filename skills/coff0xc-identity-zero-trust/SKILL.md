@@ -1,6 +1,6 @@
 ---
 name: coff0xc-identity-zero-trust
-description: "Use when the user requests identity, IAM, zero trust, AD/Active Directory, Kerberos, SSO/MFA, BloodHound, PAM, service accounts, permission/credential risk, identity paths, lateral-movement defense, access governance, or privileged-account convergence. Manual trigger: Use coff0xc-identity-zero-trust."
+description: "Use for identity, IAM, zero trust, AD/Active Directory, Kerberos, SSO/MFA, BloodHound, PAM, service accounts, permission/credential risk, identity paths, lateral-movement defense, access governance. Trigger: use coff0xc-identity-zero-trust."
 ---
 
 # coff0xc-identity-zero-trust

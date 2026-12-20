@@ -1,6 +1,6 @@
 ---
 name: coff0xc-research-drawio-diagram
-description: "Use when the user requests draw.io, diagrams.net, .drawio, research figures, paper method figures, architecture/method/model diagrams, algorithm pipelines, or Transformer/CNN/GNN/diffusion/RAG/agent architecture diagrams. Before drawing, a paper/arXiv/official GitHub/docs or user-provided source is required. Manual trigger: Use coff0xc-research-drawio-diagram."
+description: "Use for draw.io, diagrams.net, .drawio, research figures, paper method figures, architecture/method/model diagrams, algorithm pipelines, Transformer/CNN/GNN/diffusion/RAG/agent diagrams. Official source required before drawing. Trigger: use coff0xc-research-drawio-diagram."
 ---
 
 # coff0xc-research-drawio-diagram

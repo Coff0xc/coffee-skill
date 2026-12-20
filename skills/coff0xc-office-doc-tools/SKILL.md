@@ -1,6 +1,6 @@
 ---
 name: coff0xc-office-doc-tools
-description: "Use when the user requests formal Office or file-based deliverables: PPT PPTX PowerPoint slides deck, DOCX Word redline comments, PDF read create review render, Excel XLSX CSV workbook chart formula table export. Requires editable files and render/OOXML/formula/format checks. Manual trigger: Use coff0xc-office-doc-tools."
+description: "Use for formal Office deliverables: PPT PPTX PowerPoint slides deck, DOCX Word redline comments, PDF read create review render, Excel XLSX CSV workbook chart formula table export. Requires editable files and render/OOXML/formula checks. Trigger: use coff0xc-office-doc-tools."
 ---
 
 # coff0xc-office-doc-tools
@@ -17,9 +17,7 @@ description: "Use when the user requests formal Office or file-based deliverable
 Follow this section first for ordinary Office file tasks; expand the full gates only for artifact quality eval, formal release, or complex cross-file delivery.
 
 ## Capability
-Office document-tool capability for formal file delivery in PowerPoint, Word, PDF, and Excel/CSV. It is not about "writing a paragraph"; it is about turning content into files other people can open, edit, review, print, and keep using.
-
-This skill fits when the user says "make me a PPT / edit a DOCX / check a PDF / process an Excel file / produce a deliverable file." It puts artifact quality first: the file must exist, the content must be right, the formatting must hold, the formulas must compute, and the layout must have been looked at — completion must not be claimed on text guesswork alone.
+Formal file delivery in PowerPoint, Word, PDF, and Excel/CSV: turning content into files other people can open, edit, review, print, and keep using. Artifact quality first — the file must exist, content and formatting must hold, formulas must compute, and layout must have been looked at; never claim completion on text guesswork alone.
 
 ## What It Can Deliver
 - Editable `.pptx` decks: page structure, charts, tables, images, narrative logic, export checks, and preview QA.
@@ -43,11 +41,10 @@ This skill fits when the user says "make me a PPT / edit a DOCX / check a PDF / 
 - By default only local, reversible, verifiable low-risk work; confirm first for anything involving production, credentials, payment, remote writes, deletion, publishing, or permission changes.
 
 ## Why You Can Trust It
-- File deliverables require an evidence chain of "file exists + content checked + visual/structural verification."
-- PPT/DOCX/PDF quality cannot be judged from text extraction alone; layout work needs render or preview checks.
-- Excel/XLSX cannot be judged by surface formatting alone; key formulas, reference ranges, error values, and chart sources must be checked.
-- Editing existing files follows a minimal-change principle: preserve structure, styles, and the original file, and avoid untraceable overwrites.
-- Final replies distinguish "verified," "could not be verified," and "needs manual review," and never present checks that were not run as passed.
+- Evidence chain: file exists + content checked + visual/structural verification; text extraction alone cannot judge PPT/DOCX/PDF layout.
+- Excel/XLSX: check key formulas, reference ranges, error values, and chart sources, not surface formatting alone.
+- Minimal change when editing: preserve structure, styles, and the original; avoid untraceable overwrites.
+- Final replies distinguish verified / could not be verified / needs manual review; never present unrun checks as passed.
 
 ## Typical Usage
 ```text
@@ -58,12 +55,7 @@ Use coff0xc-office-doc-tools to review this PDF report for layout, missing pages
 ```
 
 ## Runtime / Tool Fallback
-For Office tasks, prefer plugins or MCP tools already loaded in the current session instead of hardcoded version paths.
-
-- PPT/PPTX: prefer `presentations:Presentations`; if the path/version does not match, switch to the workspace dependency loader, Office tools, or a local OOXML/Python/JS generation path instead of repeatedly guessing plugin directories.
-- DOCX: prefer `documents:documents` or Office document tools; when rendering is unavailable, do a structural check and state explicitly that visual QA is not done.
-- Excel/XLSX/CSV: prefer `spreadsheets:Spreadsheets` or Office spreadsheet tools; when a full Excel engine is unavailable, only claim formula/structure checks within the supported scope.
-- PDF: prefer PDF rendering/page checks; text extraction alone does not prove the layout passed.
+Prefer plugins or MCP tools already loaded in the session over hardcoded version paths: `presentations:Presentations` for PPT/PPTX, `documents:documents` for DOCX, `spreadsheets:Spreadsheets` for Excel/XLSX/CSV. On path/version mismatch, fall back to the workspace dependency loader or a local OOXML/Python/JS path instead of guessing plugin directories. When rendering is unavailable, do a structural check and state explicitly that visual QA is not done; for PDF, text extraction alone does not prove the layout passed.
 
 If the goal is a formal defense PPT, thesis defense, project defense, graduation project, or "rewrite the PPT from the DOCX and old PPTX," read `references/pptx-defense-rewrite.md`.
 

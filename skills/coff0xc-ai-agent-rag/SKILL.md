@@ -1,6 +1,6 @@
 ---
 name: coff0xc-ai-agent-rag
-description: "Use when the user requests Agent, RAG, LLM, Prompt, embedding, vector database, LangChain/AutoGen, tool calling, multi-model orchestration, memory/caching, evaluation, observability, cost, failure recovery, or a production-ready AI assistant. Deliver architecture, tool schemas, retrieval citations, evals, and degradation. Manual trigger: Use coff0xc-ai-agent-rag."
+description: "Use for Agent, RAG, LLM, Prompt, embedding, vector DB, LangChain/AutoGen, tool calling, multi-model orchestration, memory/caching, evaluation, observability, cost, failure recovery. Deliver architecture, tool schemas, retrieval citations, evals, degradation. Trigger: use coff0xc-ai-agent-rag."
 ---
 
 # coff0xc-ai-agent-rag

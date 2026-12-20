@@ -1,6 +1,6 @@
 ---
 name: coff0xc-purple-deception
-description: "Use when the user requests purple team, ATT&CK, control validation, detection coverage, emulation plan, honeypot/deception, decoy/canary, SOC improvement, detection effectiveness, coverage metrics, or defensive-capability validation. Authorized defensive exercises only. Manual trigger: Use coff0xc-purple-deception."
+description: "Use for purple team, ATT&CK, control validation, detection coverage, emulation plan, honeypot/deception, decoy/canary, SOC improvement, detection effectiveness, coverage metrics. Authorized defensive exercises only. Trigger: use coff0xc-purple-deception."
 ---
 
 # coff0xc-purple-deception

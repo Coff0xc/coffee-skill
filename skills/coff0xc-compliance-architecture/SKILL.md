@@ -1,6 +1,6 @@
 ---
 name: coff0xc-compliance-architecture
-description: "Use when the user requests security architecture, threat modeling, compliance, data security/privacy/DLP, or baselines: STRIDE, MLPS (China classified protection), PCI-DSS, GDPR, ISO27001, SOC2, CIS/NIST, control evidence, risk register, audit log, executive/compliance report, release evidence. Manual trigger: Use coff0xc-compliance-architecture."
+description: "Use for security architecture, threat modeling, compliance, data security/privacy/DLP, baselines: STRIDE, MLPS, PCI-DSS, GDPR, ISO27001, SOC2, CIS/NIST, control evidence, risk register, audit log, compliance report. Trigger: use coff0xc-compliance-architecture."
 ---
 
 # coff0xc-compliance-architecture

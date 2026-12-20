@@ -1,7 +1,7 @@
 [
   {
     "name": "coff0xc-software-engineering",
-    "description": "Use when the user asks for dev/software engineering: build product, repo repair, failing tests/CI, bugfix, feature/refactor, full-stack/end-to-end implementation, REST API/frontend UI implementation, scripts, Python/JS/TS/Go/Rust/Java/C/C++/Shell, dashboard/admin/API, browser smoke, diff/lockfile hygiene, minimal repair, direct implementation, proof it works. Manual trigger: use coff0xc-software-engineering.",
+    "description": "Use for dev/software engineering: build product, repo repair, failing tests/CI, bugfix, feature/refactor, full-stack implementation, REST API/frontend UI, scripts, Python/JS/TS/Go/Rust/Java/C/C++/Shell, dashboard/API, browser smoke, minimal fix, prove it works. Trigger: use coff0xc-software-engineering.",
     "source_skills": [
       "c-cpp-dev",
       "code-simplifier",
@@ -34,7 +34,7 @@
   },
   {
     "name": "coff0xc-ai-agent-rag",
-    "description": "Use when the user asks for Agent, RAG, LLM, Prompt, embedding, vector databases, LangChain/AutoGen, tool calling, multi-model orchestration, memory/caching, evaluation, observability, cost, failure recovery, or a shippable AI assistant. Deliver architecture, tool schemas, retrieval citations, evals, and fallbacks. Manual trigger: use coff0xc-ai-agent-rag.",
+    "description": "Use for Agent, RAG, LLM, Prompt, embedding, vector DB, LangChain/AutoGen, tool calling, multi-model orchestration, memory/caching, evaluation, observability, cost, failure recovery. Deliver architecture, tool schemas, retrieval citations, evals, degradation. Trigger: use coff0xc-ai-agent-rag.",
     "source_skills": [
       "ai-agent-dev",
       "ai-orchestrator",
@@ -57,7 +57,7 @@
   },
   {
     "name": "coff0xc-api-data-platform",
-    "description": "Use when the user asks for API, database, data platform, CLI/SDK, or interface contracts: REST, GraphQL, OpenAPI, SQL/Postgres, schema/migration, pagination, authentication/authorization, error codes, JSON, ETL, data quality, usage ledger, filter builder, impact analysis. Manual trigger: use coff0xc-api-data-platform.",
+    "description": "Use for API, database, data platform, CLI/SDK, interface contracts: REST, GraphQL, OpenAPI, SQL/Postgres, schema/migration, pagination, auth, error codes, JSON, ETL, data quality, usage ledger, impact analysis. Trigger: use coff0xc-api-data-platform.",
     "source_skills": [
       "api-design",
       "database",
@@ -79,7 +79,7 @@
   },
   {
     "name": "coff0xc-ui-doc-output",
-    "description": "Use when the user asks for UI/frontend/product surface/report/translation polish: dashboard/admin/SaaS, component/design system, responsive/mobile, accessibility/ARIA/contrast, loading/empty/error/hover/focus/keyboard states, browser smoke/screenshot/console cleanliness, anti-AI visual polish. Use coff0xc-office-doc-tools for formal Office files. Manual trigger: use coff0xc-ui-doc-output.",
+    "description": "Use for UI/frontend/product surface/report/translation polish: dashboard/admin/SaaS, component/design system, responsive/mobile, accessibility/ARIA/contrast, loading/empty/error/hover/focus/keyboard states, browser smoke/screenshot, anti-AI visual polish. Trigger: use coff0xc-ui-doc-output.",
     "source_skills": [
       "UIdesign",
       "quick-translate"
@@ -102,7 +102,7 @@
   },
   {
     "name": "coff0xc-office-doc-tools",
-    "description": "Use when the user asks for formal Office or file-type deliverables: PPT PPTX PowerPoint slides deck, DOCX Word redline comments, PDF read create review render, Excel XLSX CSV workbook chart formula table export. Editable files, render/OOXML/formula/format checks required. Manual trigger: use coff0xc-office-doc-tools.",
+    "description": "Use for formal Office deliverables: PPT PPTX PowerPoint slides deck, DOCX Word redline comments, PDF read create review render, Excel XLSX CSV workbook chart formula table export. Requires editable files and render/OOXML/formula checks. Trigger: use coff0xc-office-doc-tools.",
     "source_skills": [
       "documents",
       "presentations",
@@ -128,7 +128,7 @@
   },
   {
     "name": "coff0xc-research-drawio-diagram",
-    "description": "Use when the user asks for draw.io, diagrams.net, .drawio, research diagrams, paper method diagrams, architecture/method/model diagrams, algorithm pipelines, Transformer/CNN/GNN/diffusion/RAG/agent architecture diagrams. A paper/arXiv/official GitHub/docs or user-provided source is needed before drawing. Manual trigger: use coff0xc-research-drawio-diagram.",
+    "description": "Use for draw.io, diagrams.net, .drawio, research figures, paper method figures, architecture/method/model diagrams, algorithm pipelines, Transformer/CNN/GNN/diffusion/RAG/agent diagrams. Official source required before drawing. Trigger: use coff0xc-research-drawio-diagram.",
     "source_skills": [
       "new workflow"
     ],
@@ -150,7 +150,7 @@
   },
   {
     "name": "coff0xc-secure-code-appsec",
-    "description": "Use when the user asks for code/AppSec audit: source/sink, taint, Web/API/GraphQL/OAuth, CSP/CORS/Cookie, LLM prompt injection, access control/authorization bypass, SSRF/XSS/SQLi, backdoor/Webshell, security regression. Authorized scope only. Manual trigger: use coff0xc-secure-code-appsec.",
+    "description": "Use for code/AppSec audit: source/sink, taint, Web/API/GraphQL/OAuth, CSP/CORS/Cookie, LLM prompt injection, authorization bypass, SSRF/XSS/SQLi, backdoor/Webshell, security regression. Authorized scope only. Trigger: use coff0xc-secure-code-appsec.",
     "source_skills": [
       "api-discovery",
       "api-security-test",
@@ -182,7 +182,7 @@
   },
   {
     "name": "coff0xc-cloud-devsecops",
-    "description": "Use when the user asks for cloud, container, Kubernetes/K8s, serverless, DevSecOps, supply chain, CI/CD, or secrets: AWS/Azure/GCP, IAM, S3/Blob/GCS, Docker, Terraform/IaC, GitHub Actions, SBOM/SCA, secret scanning, pipeline risk. Manual trigger: use coff0xc-cloud-devsecops.",
+    "description": "Use for cloud, container, Kubernetes/K8s, serverless, DevSecOps, supply chain, CI/CD, secrets: AWS/Azure/GCP, IAM, S3/Blob/GCS, Docker, Terraform/IaC, GitHub Actions, SBOM/SCA, secret scanning, pipeline risk. Trigger: use coff0xc-cloud-devsecops.",
     "source_skills": [
       "cloud-security",
       "container-security",
@@ -210,7 +210,7 @@
   },
   {
     "name": "coff0xc-detection-response",
-    "description": "Use when the user asks for SOC, security operations, detection engineering, threat hunting/intel, incident response/IR, forensics, malware, phishing: SIEM, Sigma, YARA, IOC, logs, alerts, EDR, timeline, alert tuning, false positives, and detection logic. Manual trigger: use coff0xc-detection-response.",
+    "description": "Use for SOC, security operations, detection engineering, threat hunting/intel, incident response/IR, forensics, malware, phishing: SIEM, Sigma, YARA, IOC, logs, alerts, EDR, timeline, alert tuning, false positives. Trigger: use coff0xc-detection-response.",
     "source_skills": [
       "detection-engineering",
       "email-security",
@@ -239,7 +239,7 @@
   },
   {
     "name": "coff0xc-vulnerability-lifecycle",
-    "description": "Use when the user asks about the vulnerability lifecycle: CVE, advisory, patch diff, CVSS/EPSS/KEV, PoC validation, bug bounty, pentest report, impact scope, remediation priority, mitigations, security patch, or remediation tracking. Authorized validation first. Manual trigger: use coff0xc-vulnerability-lifecycle.",
+    "description": "Use for vulnerability lifecycle: CVE, advisory, patch diff, CVSS/EPSS/KEV, PoC validation, bug bounty, pentest report, impact scope, fix priority, mitigation, security patch, fix tracking. Authorized validation first. Trigger: use coff0xc-vulnerability-lifecycle.",
     "source_skills": [
       "bug-bounty",
       "pentest-report",
@@ -264,7 +264,7 @@
   },
   {
     "name": "coff0xc-identity-zero-trust",
-    "description": "Use when the user asks for identity, IAM, zero trust, AD/Active Directory, Kerberos, SSO/MFA, BloodHound, PAM, service accounts, permission/credential risk, identity paths, lateral movement defense, access governance, or privileged-account consolidation. Manual trigger: use coff0xc-identity-zero-trust.",
+    "description": "Use for identity, IAM, zero trust, AD/Active Directory, Kerberos, SSO/MFA, BloodHound, PAM, service accounts, permission/credential risk, identity paths, lateral-movement defense, access governance. Trigger: use coff0xc-identity-zero-trust.",
     "source_skills": [
       "ad-pentest",
       "credential-access",
@@ -290,7 +290,7 @@
   },
   {
     "name": "coff0xc-authorized-assessment",
-    "description": "Use only for authorized security assessment / when the user asks for an authorized assessment, ROE, attack surface, recon/fingerprint, red team/adversary emulation, defense-oriented attack-chain planning, control validation, CDN/WAF boundaries, phishing/social-engineering simulation planning, or reporting. Confirm scope before high-risk actions. Manual trigger: use coff0xc-authorized-assessment.",
+    "description": "Use only for authorized security assessment: ROE, attack surface, recon/fingerprint, red team/adversary emulation, defensive attack-chain planning, control validation, CDN/WAF boundaries, phishing simulation planning, reports. Confirm scope first. Trigger: use coff0xc-authorized-assessment.",
     "source_skills": [
       "attack-chain-orchestrator",
       "autoredteam-orchestrator",
@@ -325,7 +325,7 @@
   },
   {
     "name": "coff0xc-binary-mobile-iot",
-    "description": "Use when the user asks for reverse engineering, PWN, kernel, APK/IPA, Frida, firmware, IoT/ICS/SCADA, PLC/Modbus, UART/JTAG/SPI, BLE/RF, CTF, crypto review, constant-time, device packages, or executable analysis. Manual trigger: use coff0xc-binary-mobile-iot.",
+    "description": "Use for reverse engineering, PWN, kernel, APK/IPA, Frida, firmware, IoT/ICS/SCADA, PLC/Modbus, UART/JTAG/SPI, BLE/RF, CTF, crypto review, constant-time, device packages, executable analysis. Trigger: use coff0xc-binary-mobile-iot.",
     "source_skills": [
       "binary-exploit",
       "crypto-security",
@@ -355,7 +355,7 @@
   },
   {
     "name": "coff0xc-blockchain-security",
-    "description": "Use when the user asks for blockchain, smart contract, DeFi/Web3, multi-chain security: Solidity/EVM, Solana, Cosmos, Substrate, Cairo/StarkNet, TON, Algorand, AMM, oracle, bridge, token/NFT, Foundry/Hardhat/Slither, asset flows, and permissions. Manual trigger: use coff0xc-blockchain-security.",
+    "description": "Use for blockchain, smart contract, DeFi/Web3, multi-chain security: Solidity/EVM, Solana, Cosmos, Substrate, Cairo/StarkNet, TON, Algorand, AMM, oracle, bridge, token/NFT, Foundry/Hardhat/Slither, asset flows, permissions. Trigger: use coff0xc-blockchain-security.",
     "source_skills": [
       "blockchain-security"
     ],
@@ -378,7 +378,7 @@
   },
   {
     "name": "coff0xc-compliance-architecture",
-    "description": "Use when the user asks for security architecture, threat modeling, compliance, data security/privacy/DLP, baselines: STRIDE, MLPS classified protection, PCI-DSS, GDPR, ISO27001, SOC2, CIS/NIST, control evidence, risk register, audit log, executive/compliance report, release evidence. Manual trigger: use coff0xc-compliance-architecture.",
+    "description": "Use for security architecture, threat modeling, compliance, data security/privacy/DLP, baselines: STRIDE, MLPS, PCI-DSS, GDPR, ISO27001, SOC2, CIS/NIST, control evidence, risk register, audit log, compliance report. Trigger: use coff0xc-compliance-architecture.",
     "source_skills": [
       "compliance-audit",
       "data-security",
@@ -401,7 +401,7 @@
   },
   {
     "name": "coff0xc-purple-deception",
-    "description": "Use when the user asks for purple team, ATT&CK, control validation, detection coverage, emulation plan, honeypot/deception, decoy/canary, SOC improvement, detection effectiveness, coverage metrics, or defensive-capability validation. Authorized defensive exercises only. Manual trigger: use coff0xc-purple-deception.",
+    "description": "Use for purple team, ATT&CK, control validation, detection coverage, emulation plan, honeypot/deception, decoy/canary, SOC improvement, detection effectiveness, coverage metrics. Authorized defensive exercises only. Trigger: use coff0xc-purple-deception.",
     "source_skills": [
       "honeypot",
       "purple-team"
@@ -422,7 +422,7 @@
   },
   {
     "name": "coff0xc-network-protocol-security",
-    "description": "Use when the user asks for network/protocol security: TLS, DNS, TCP/UDP, HTTP/2, HTTP/3, QUIC, WiFi, Bluetooth/BLE, RF, packet/pcap/Wireshark, packet capture, handshakes, state machines, secure communication, ProVerif, or Mermaid protocol diagrams. Manual trigger: use coff0xc-network-protocol-security.",
+    "description": "Use for network/protocol security: TLS, DNS, TCP/UDP, HTTP/2, HTTP/3, QUIC, WiFi, Bluetooth/BLE, RF, packet/pcap/Wireshark, handshakes, state machines, secure communication, ProVerif, Mermaid protocol diagrams. Trigger: use coff0xc-network-protocol-security.",
     "source_skills": [
       "network-protocol",
       "wireless-security"
@@ -443,7 +443,7 @@
   },
   {
     "name": "coff0xc-skill-router",
-    "description": "Coff0xc lightweight skill router/composer. Use only when the user asks AI to decide which coff0xc skills to use, chain skills, build a task/workflow graph, orchestrate vibe coding, handle cross-domain/multi-domain work, or recover an uncertain trigger. Also for broad plan work spanning dev API UI or security cloud identity detection compliance Office. Chinese triggers: autonomous orchestration, multiple skills, AI deciding for itself, cross-domain, workflow graph. Do not use the router for narrow tasks.",
+    "description": "Coff0xc lightweight skill router/composer. Use only when the user asks AI to decide which coff0xc skills to use, chain skills, build a task/workflow graph, orchestrate vibe coding, handle cross-domain work, or recover an uncertain trigger. Not for narrow tasks.",
     "source_skills": [],
     "similar_installed_skills": [],
     "security_boundary": true,
