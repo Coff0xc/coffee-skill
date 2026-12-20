@@ -9,10 +9,10 @@ Important: this is a local proxy evaluation based on `SKILL.md` frontmatter meta
 - Cases: 132
 - Skills: 18
 - Threshold: 3.0
-- Positive top-1 rate: 1.0
+- Positive top-1 rate: 0.9829
 - Positive top-3 rate: 1.0
 - Positive triggered rate: 1.0
-- Router top-1 rate: 1.0
+- Router top-1 rate: 0.9474
 - Router top-3 rate: 1.0
 - Composition full top-N rate: 1.0
 - Negative no-trigger rate: 1.0
@@ -36,9 +36,9 @@ Important: this is a local proxy evaluation based on `SKILL.md` frontmatter meta
 | `coff0xc-purple-deception` | 5 | 1.0 | 1.0 | 1.0 |
 | `coff0xc-research-drawio-diagram` | 5 | 1.0 | 1.0 | 1.0 |
 | `coff0xc-secure-code-appsec` | 5 | 1.0 | 1.0 | 1.0 |
-| `coff0xc-skill-router` | 19 | 1.0 | 1.0 | 1.0 |
+| `coff0xc-skill-router` | 19 | 0.9474 | 1.0 | 1.0 |
 | `coff0xc-software-engineering` | 9 | 1.0 | 1.0 | 1.0 |
-| `coff0xc-ui-doc-output` | 7 | 1.0 | 1.0 | 1.0 |
+| `coff0xc-ui-doc-output` | 7 | 0.8571 | 1.0 | 1.0 |
 | `coff0xc-vulnerability-lifecycle` | 5 | 1.0 | 1.0 | 1.0 |
 
 ## Failures
